@@ -1,20 +1,1603 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="LVGL.Portable.vcxitems.filters" />
-  <Import Project="LVGL.Drivers.vcxitems.filters" />
-  <ItemGroup>
-    <ClInclude Include="lv_conf.h" />
-    <ClInclude Include="lv_drv_conf.h" />
-  </ItemGroup>
   <ItemGroup>
     <Manifest Include="LVGL.Simulator.manifest" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Mile.Project.Properties.h" />
-    <ClInclude Include="resource.h" />
+    <ClCompile Include="LVGL.Simulator.cpp" />
+    <ClCompile Include="lvgl\src\core\lv_disp.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_event.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_group.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_indev.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_indev_scroll.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_obj.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_obj_class.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_obj_draw.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_obj_pos.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_obj_scroll.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_obj_style.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_obj_style_gen.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_obj_tree.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_refr.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\core\lv_theme.c">
+      <Filter>lvgl\core</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\env_support\rt-thread\lv_rt_thread_port.c">
+      <Filter>lvgl\env_support</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\arm2d\lv_gpu_arm2d.c">
+      <Filter>lvgl\draw\arm2d</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\nxp\pxp\lv_draw_pxp_blend.c">
+      <Filter>lvgl\draw\nxp\pxp</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\nxp\pxp\lv_gpu_nxp_pxp.c">
+      <Filter>lvgl\draw\nxp\pxp</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\nxp\pxp\lv_gpu_nxp_pxp_osa.c">
+      <Filter>lvgl\draw\nxp\pxp</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\nxp\vglite\lv_draw_vglite_arc.c">
+      <Filter>lvgl\draw\nxp\vglite</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\nxp\vglite\lv_draw_vglite_blend.c">
+      <Filter>lvgl\draw\nxp\vglite</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\nxp\vglite\lv_draw_vglite_rect.c">
+      <Filter>lvgl\draw\nxp\vglite</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\nxp\vglite\lv_gpu_nxp_vglite.c">
+      <Filter>lvgl\draw\nxp\vglite</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_arc.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_bg.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_composite.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_img.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_label.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_layer.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_line.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_mask.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_polygon.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_rect.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_stack_blur.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_texture_cache.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sdl\lv_draw_sdl_utils.c">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\stm32_dma2d\lv_gpu_stm32_dma2d.c">
+      <Filter>lvgl\draw\stm32_dma2d</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_arc.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_blend.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_dither.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_gradient.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_img.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_layer.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_letter.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_line.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_polygon.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_rect.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\sw\lv_draw_sw_transform.c">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\swm341_dma2d\lv_gpu_swm341_dma2d.c">
+      <Filter>lvgl\draw\swm341_dma2d</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_dejavu_16_persian_hebrew.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_fmt_txt.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_loader.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_8.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_10.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_12.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_12_subpx.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_14.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_16.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_18.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_20.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_22.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_24.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_26.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_28.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_28_compressed.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_30.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_32.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_34.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_36.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_38.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_40.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_42.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_44.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_46.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_montserrat_48.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_simsun_16_cjk.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_unscii_8.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\font\lv_font_unscii_16.c">
+      <Filter>lvgl\font</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\hal\lv_hal_disp.c">
+      <Filter>lvgl\hal</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\hal\lv_hal_indev.c">
+      <Filter>lvgl\hal</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\hal\lv_hal_tick.c">
+      <Filter>lvgl\hal</Filter>
+    </ClCompile>
+    <ClCompile Include="ArduinoPatchLibrary\ArduinoBLETester.cpp">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClCompile>
+    <ClCompile Include="ArduinoPatchLibrary\ArduinoBLE.cpp">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClCompile>
+    <ClCompile Include="ArduinoPatchLibrary\Arduino.cpp">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\indev\AD_touch.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\SSD1963.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\ST7565.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\indev\xkb.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\indev\XPT2046.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\win_drv.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\win32drv\win32drv.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\gtkdrv\gtkdrv.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\GC9A01.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\fbdev.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\indev\evdev.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\ILI9341.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\indev\FT5406EE8.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\LvglGui.cpp">
+      <Filter>SpecializedDisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\wayland\wayland.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\drm.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\stats\BaseLogger.cpp">
+      <Filter>SpecializedDisplay\stats</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\BaseLvObject.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BaseNumericMonitorSmall.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BatteryCapacityImageMonitorSmall.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\main\BatteryCapacityMonitorMain.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\main</Filter>
+    </ClCompile>
+    <ClCompile Include="ArduinoPatchLibrary\Display.cpp">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClCompile>
+    <ClCompile Include="ArduinoPatchLibrary\TestBluetoothBikeController.cpp">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\TimeticksMonitorSmall.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\Bluetooth.cpp">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothBike.cpp">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\sdl\sdl.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\sdl\sdl_common.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\sdl\sdl_gpu.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\PressButton.cpp">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\indev\libinput.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\UC1610.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\Phone.cpp">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\SHARP_MIP.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="lv_drivers\display\R61581.c">
+      <Filter>lv_drivers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\Spanner.cpp">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothBikeRequest.cpp">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothBikeState.cpp">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\BluetoothConnection.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\BluetoothScanList.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ButtonLabelBar.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\ConfigStore.cpp">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\IntegerSelectMenu.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\MainView.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\MemoryMonitorSmall.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\MonitorLvObject.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\MotorAssistLevelDotsMonitorSmall.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\MonitorSelector.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ValueSelectMenu.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\main\SpeedGraphMonitorMain.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\main</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ScrollMenuItem.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ScrollMenu.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\SavesAppender.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\main\RiderPowerGraphMonitorMain.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\main</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\NavigationMenu.cpp">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\layout\BaseMonitorLayout.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\layout</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\medium\BaseNumericMonitorMedium.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\medium</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothController.cpp">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_arc.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_img.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_label.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_layer.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_line.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_mask.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_rect.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_transform.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_draw_triangle.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_img_buf.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_img_cache.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\lv_img_decoder.c">
+      <Filter>lvgl\draw</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\draw\nxp\lv_gpu_nxp.c">
+      <Filter>lvgl\draw\nxp</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\lv_extra.c">
+      <Filter>lvgl\extra</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\layouts\flex\lv_flex.c">
+      <Filter>lvgl\extra\layouts\flex</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\layouts\grid\lv_grid.c">
+      <Filter>lvgl\extra\layouts\grid</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_anim.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_anim_timeline.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_area.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_async.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_bidi.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_color.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_fs.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_gc.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_ll.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_log.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_lru.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_math.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_mem.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_printf.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_style.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_style_gen.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_templ.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_timer.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_tlsf.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_txt.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_txt_ap.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\misc\lv_utils.c">
+      <Filter>lvgl\misc</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\themes\mono\lv_theme_mono.c">
+      <Filter>lvgl\extra\themes\mono</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\themes\default\lv_theme_default.c">
+      <Filter>lvgl\extra\themes\default</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\themes\basic\lv_theme_basic.c">
+      <Filter>lvgl\extra\themes\basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Arduino_LvGL_Glue\src\Arduino_LvGL_Glue.cpp">
+      <Filter>Arduino_LvGL_Glue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothHeartRateMonitor.cpp">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothScanner.cpp">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\Display.cpp">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_arc.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_bar.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_btn.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_btnmatrix.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_canvas.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_checkbox.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_dropdown.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_img.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_label.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_line.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_objx_templ.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_roller.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_slider.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_switch.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_table.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\widgets\lv_textarea.c">
+      <Filter>lvgl\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\win\lv_win.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\tileview\lv_tileview.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\tabview\lv_tabview.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\spinner\lv_spinner.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\spinbox\lv_spinbox.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\span\lv_span.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\msgbox\lv_msgbox.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\meter\lv_meter.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\menu\lv_menu.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\list\lv_list.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\led\lv_led.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\keyboard\lv_keyboard.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\imgbtn\lv_imgbtn.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\colorwheel\lv_colorwheel.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\chart\lv_chart.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\calendar\lv_calendar.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\calendar\lv_calendar_header_arrow.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\calendar\lv_calendar_header_dropdown.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\widgets\animimg\lv_animimg.c">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\GraphPlot.cpp">
+      <Filter>SpecializedDisplay\gui\monitors</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\main\BaseMonitorMain.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\main</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\medium\BaseMonitorMedium.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\medium</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BaseMonitorSmall.cpp">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\themes\display_theme.cpp">
+      <Filter>SpecializedDisplay\themes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\themes\lv_theme_TDISPLAY_S3.cpp">
+      <Filter>SpecializedDisplay\themes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\Ride.cpp">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Bluetooth.cpp">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Configure.cpp">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Diagnose.cpp">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Ride.cpp">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Rides.cpp">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Settings.cpp">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Tune.cpp">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClCompile>
+    <ClCompile Include="lvgl\src\extra\libs\fsdrv\lv_fs_win32.c">
+      <Filter>lvgl\extra\libs</Filter>
+    </ClCompile>
+    <ClCompile Include="Arduino_LvGL_Glue\src\Utilities\Adafruit_To_LvGL_Font.cpp">
+      <Filter>Arduino_LvGL_Glue\font</Filter>
+    </ClCompile>
+    <ClCompile Include="Adafruit_LvGL_Glue\src\LvglFonts\lv_font_symbols_8.c">
+      <Filter>Arduino_LvGL_Glue\font</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeAssistPresetsMenu.cpp">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\GraphAxis.cpp">
+      <Filter>SpecializedDisplay\gui\monitors</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\GraphMonitor.cpp">
+      <Filter>SpecializedDisplay\gui\monitors</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\GraphMonitorIterator.cpp">
+      <Filter>SpecializedDisplay\gui\monitors</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\DisplayAssistPresetsStoreMenu.cpp">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\DisplayAssistPresetsDeleteMenu.cpp">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\themes\lv_theme_TDISPLAY.cpp">
+      <Filter>SpecializedDisplay\themes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Arduino\BTSpecializedDisplay\src\themes\lv_theme_SH1107.cpp">
+      <Filter>SpecializedDisplay\themes</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="LVGL.Simulator.cpp" />
+    <ClInclude Include="Adafruit_I2CDevice.h" />
+    <ClInclude Include="Adafruit_SPIDevice.h" />
+    <ClInclude Include="ArduinoCore-API\api\Interrupts.h" />
+    <ClInclude Include="lvgl.h" />
+    <ClInclude Include="lvgl_list_sh110x.h" />
+    <ClInclude Include="lv_conf.h" />
+    <ClInclude Include="lv_bin_demo_widgets.h" />
+    <ClInclude Include="Print.h" />
+    <ClInclude Include="SPI.h" />
+    <ClInclude Include="lv_drv_conf.h" />
+    <ClInclude Include="Mile.Project.Properties.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="lvgl\src\lv_api_map.h">
+      <Filter>lvgl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\lv_conf_internal.h">
+      <Filter>lvgl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\lv_conf_kconfig.h">
+      <Filter>lvgl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\lvgl.h">
+      <Filter>lvgl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_disp.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_event.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_group.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_indev.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_indev_scroll.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_obj.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_obj_class.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_obj_draw.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_obj_pos.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_obj_scroll.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_obj_style.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_obj_style_gen.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_obj_tree.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_refr.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\core\lv_theme.h">
+      <Filter>lvgl\core</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\arm2d\lv_gpu_arm2d.h">
+      <Filter>lvgl\draw\arm2d</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\nxp\pxp\lv_draw_pxp_blend.h">
+      <Filter>lvgl\draw\nxp\pxp</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\nxp\pxp\lv_gpu_nxp_pxp.h">
+      <Filter>lvgl\draw\nxp\pxp</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\nxp\pxp\lv_gpu_nxp_pxp_osa.h">
+      <Filter>lvgl\draw\nxp\pxp</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\nxp\vglite\lv_draw_vglite_arc.h">
+      <Filter>lvgl\draw\nxp\vglite</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\nxp\vglite\lv_draw_vglite_blend.h">
+      <Filter>lvgl\draw\nxp\vglite</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\nxp\vglite\lv_draw_vglite_rect.h">
+      <Filter>lvgl\draw\nxp\vglite</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\nxp\vglite\lv_gpu_nxp_vglite.h">
+      <Filter>lvgl\draw\nxp\vglite</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_composite.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_img.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_layer.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_mask.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_priv.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_rect.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_stack_blur.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_texture_cache.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sdl\lv_draw_sdl_utils.h">
+      <Filter>lvgl\draw\sdl</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\stm32_dma2d\lv_gpu_stm32_dma2d.h">
+      <Filter>lvgl\draw\stm32_dma2d</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sw\lv_draw_sw.h">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sw\lv_draw_sw_blend.h">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sw\lv_draw_sw_dither.h">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\sw\lv_draw_sw_gradient.h">
+      <Filter>lvgl\draw\sw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\swm341_dma2d\lv_gpu_swm341_dma2d.h">
+      <Filter>lvgl\draw\swm341_dma2d</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\font\lv_font.h">
+      <Filter>lvgl\font</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\font\lv_font_fmt_txt.h">
+      <Filter>lvgl\font</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\font\lv_font_loader.h">
+      <Filter>lvgl\font</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\font\lv_symbol_def.h">
+      <Filter>lvgl\font</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\hal\lv_hal.h">
+      <Filter>lvgl\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\hal\lv_hal_disp.h">
+      <Filter>lvgl\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\hal\lv_hal_indev.h">
+      <Filter>lvgl\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\hal\lv_hal_tick.h">
+      <Filter>lvgl\hal</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoPatchLibrary\ArduinoBLETester.h">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoPatchLibrary\ArduinoBLE.h">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoPatchLibrary\Arduino.h">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\ArduinoAPI.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\AD_touch.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\SSD1963.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\ST7565.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\xkb.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\XPT2046.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoPatchLibrary\Wire.h">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\win_drv.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\win32drv\win32drv.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\gtkdrv\gtkdrv.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\GC9A01.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\fbdev.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\evdev.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\HardwareI2C.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\HardwareSerial.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\HardwareSPI.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\ILI9341.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\FT5406EE8.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\LvglGui.h">
+      <Filter>SpecializedDisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\wayland\wayland.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\IPAddress.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="Adafruit_GFX.h">
+      <Filter>Adafruit_GFX</Filter>
+    </ClInclude>
+    <ClInclude Include="Adafruit-GFX-Library\Adafruit_GFX.h">
+      <Filter>Adafruit_GFX</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Binary.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Compat.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Client.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Common.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\drm.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\itoa.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\lv_drv_conf_template.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\stats\BaseLogger.h">
+      <Filter>SpecializedDisplay\stats</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\BaseLvObject.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BaseNumericMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BatteryCapacityImageMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\main\BatteryCapacityMonitorMain.h">
+      <Filter>SpecializedDisplay\gui\monitors\main</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BatteryCapacityMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BatteryCurrentMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BatteryVoltageMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoPatchLibrary\TestBluetoothBikeController.h">
+      <Filter>Arduino-Patch-Library</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\TimeticksMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\Bluetooth.h">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothBike.h">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\sdl\sdl_gpu.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\sdl\sdl.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\sdl\sdl_common.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\WCharacter.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Udp.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\USBAPI.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\mousewheel.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\monitor.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\mouse.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\PressButton.h">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\keyboard.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\indev\libinput_drv.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\UC1610.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\Phone.h">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\String.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Stream.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\SHARP_MIP.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Server.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\RingBuffer.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Print.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\Printable.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="lv_drivers\display\R61581.h">
+      <Filter>lv_drivers</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoCore-API\api\PluggableUSB.h">
+      <Filter>ArduinoCore-API</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\Spanner.h">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeAssistLevelsMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeAssistMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeBeeperMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\config\BikeConfig.h">
+      <Filter>SpecializedDisplay\config</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeEcoAssistMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikePeakAssistLevelsMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeTrailAssistMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeTurboAssistMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeWheelCircumferenceMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\BikeConfigIntegerSelectMenu.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BlankMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothBikeDefinitions.h">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothBikeRequest.h">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothBikeState.h">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\BluetoothConnection.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\BluetoothScanList.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\config\BTAddressConfig.h">
+      <Filter>SpecializedDisplay\config</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ButtonLabelBar.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ButtonLabelledLvObject.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\ConfigMainMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\ConfigBikeMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\ConfigDisplayMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\ConfigStore.h">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\Display.h">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\DisplayBrightnessMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\config\DisplayConfig.h">
+      <Filter>SpecializedDisplay\config</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\DisplayConfigIntegerSelectMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\DisplayConnectBatteryOnlyMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\DisplayConnectOnBootMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\DisplayUnitsMetricImperialMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\IntegerSelectMenu.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\layout\MainSmallMonitorLayout.h">
+      <Filter>SpecializedDisplay\gui\monitors\layout</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\MainView.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\MemoryMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\MonitorLvObject.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\MotorPowerMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\MotorAssistLevelDotsMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\MotorAssistLevelMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\MotorOdometerMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\MonitorSelector.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\layout\MultiSmallMonitorLayout.h">
+      <Filter>SpecializedDisplay\gui\monitors\layout</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ValueSelectMenuItem.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ValueSelectMenu.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\SpeedMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\stats\SpeedMeterLogger.h">
+      <Filter>SpecializedDisplay\stats</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\main\SpeedGraphMonitorMain.h">
+      <Filter>SpecializedDisplay\gui\monitors\main</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ScrollMenuItem.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\ScrollMenu.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\config\SavesNames.h">
+      <Filter>SpecializedDisplay\config</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\SavesAppender.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\stats\PowerMeterLogger.h">
+      <Filter>SpecializedDisplay\stats</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\RiderPowerMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\main\RiderPowerGraphMonitorMain.h">
+      <Filter>SpecializedDisplay\gui\monitors\main</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\NavigationMenu.h">
+      <Filter>SpecializedDisplay\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\layout\BaseMonitorLayout.h">
+      <Filter>SpecializedDisplay\gui\monitors\layout</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\layout\MediumSmallMonitorLayout.h">
+      <Filter>SpecializedDisplay\gui\monitors\layout</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\medium\BaseNumericMonitorMedium.h">
+      <Filter>SpecializedDisplay\gui\monitors\medium</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\medium\RiderPowerMonitorMedium.h">
+      <Filter>SpecializedDisplay\gui\monitors\medium</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\medium\SpeedMonitorMedium.h">
+      <Filter>SpecializedDisplay\gui\monitors\medium</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\CadenceMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\medium\CadenceMonitorMedium.h">
+      <Filter>SpecializedDisplay\gui\monitors\medium</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\dev\BluetoothController.h">
+      <Filter>SpecializedDisplay\dev</Filter>
+    </ClInclude>
+    <ClInclude Include="Arduino_LvGL_Glue\src\Arduino_LvGL_Glue.h">
+      <Filter>Arduino_LvGL_Glue</Filter>
+    </ClInclude>
+    <ClInclude Include="Arduino_LvGL_Glue\src\Arduino_LvGL_Tick_Inc.h">
+      <Filter>Arduino_LvGL_Glue</Filter>
+    </ClInclude>
+    <ClInclude Include="Arduino_LvGL_Glue\src\LvGL_Display.h">
+      <Filter>Arduino_LvGL_Glue</Filter>
+    </ClInclude>
+    <ClInclude Include="Arduino_LvGL_Glue\src\LvGL_Input.h">
+      <Filter>Arduino_LvGL_Glue</Filter>
+    </ClInclude>
+    <ClInclude Include="Hardware.h" />
+    <ClInclude Include="lvgl\src\draw\lv_draw.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_arc.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_img.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_label.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_layer.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_line.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_mask.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_rect.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_transform.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_draw_triangle.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_img_buf.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_img_cache.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\lv_img_decoder.h">
+      <Filter>lvgl\draw</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\draw\nxp\lv_gpu_nxp.h">
+      <Filter>lvgl\draw\nxp</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\lv_extra.h">
+      <Filter>lvgl\extra</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\libs\lv_libs.h">
+      <Filter>lvgl\extra\libs</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\layouts\lv_layouts.h">
+      <Filter>lvgl\extra\layouts</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\layouts\flex\lv_flex.h">
+      <Filter>lvgl\extra\layouts\flex</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\layouts\grid\lv_grid.h">
+      <Filter>lvgl\extra\layouts\grid</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\others\lv_others.h">
+      <Filter>lvgl\extra\others</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_anim.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_anim_timeline.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_area.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_assert.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_async.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_bidi.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_color.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_fs.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_gc.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_ll.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_log.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_lru.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_math.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_mem.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_printf.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_style.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_style_gen.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_templ.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_timer.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_tlsf.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_txt.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_txt_ap.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_types.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\misc\lv_utils.h">
+      <Filter>lvgl\misc</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\themes\lv_themes.h">
+      <Filter>lvgl\extra\themes</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\themes\mono\lv_theme_mono.h">
+      <Filter>lvgl\extra\themes\mono</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\themes\default\lv_theme_default.h">
+      <Filter>lvgl\extra\themes\default</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\themes\basic\lv_theme_basic.h">
+      <Filter>lvgl\extra\themes\basic</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\extra\widgets\lv_widgets.h">
+      <Filter>lvgl\extra\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_arc.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_bar.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_btn.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_btnmatrix.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_canvas.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_checkbox.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_dropdown.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_img.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_label.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_line.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_objx_templ.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_roller.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_slider.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_switch.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_table.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="lvgl\src\widgets\lv_textarea.h">
+      <Filter>lvgl\widgets</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\GraphPlot.h">
+      <Filter>SpecializedDisplay\gui\monitors</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\main\BaseMonitorMain.h">
+      <Filter>SpecializedDisplay\gui\monitors\main</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\medium\BaseMonitorMedium.h">
+      <Filter>SpecializedDisplay\gui\monitors\medium</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\small\BaseMonitorSmall.h">
+      <Filter>SpecializedDisplay\gui\monitors\small</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\themes\display_theme.h">
+      <Filter>SpecializedDisplay\themes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\themes\lv_theme_TDISPLAY_S3.h">
+      <Filter>SpecializedDisplay\themes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\Ride.h">
+      <Filter>SpecializedDisplay\img</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Bluetooth.h">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Configure.h">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Diagnose.h">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Ride.h">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Rides.h">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Settings.h">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\img\tdisplays3\Tune.h">
+      <Filter>SpecializedDisplay\img\tdisplay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\themes\lv_theme_SH1107.h">
+      <Filter>SpecializedDisplay\themes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\themes\lv_theme_TDISPLAY.h">
+      <Filter>SpecializedDisplay\themes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\BikeAssistPresetsMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\config\AssistPresets.h">
+      <Filter>SpecializedDisplay\config</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\GraphAxis.h">
+      <Filter>SpecializedDisplay\gui\monitors</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\GraphMonitor.h">
+      <Filter>SpecializedDisplay\gui\monitors</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\monitors\GraphMonitorIterator.h">
+      <Filter>SpecializedDisplay\gui\monitors</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\DisplayAssistPresetsStoreMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Arduino\BTSpecializedDisplay\src\gui\configMenus\DisplayAssistPresetsDeleteMenu.h">
+      <Filter>SpecializedDisplay\gui\configMenus</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="LVGL.Simulator.rc" />
@@ -23,6 +1606,194 @@
     <Image Include="LVGL.ico" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="lv_drivers\.github\auto-comment.yml" />
+    <None Include="lv_drivers\.github\stale.yml" />
+    <None Include="lv_drivers\.git" />
     <None Include="freetype.props" />
+    <None Include="lv_drivers\docs\astyle_c">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\docs\astyle_h">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\CMakeLists.txt">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\wayland\CMakeLists.txt">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\wayland\README.md">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\gtkdrv\README.md">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\README.md">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\library.json">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\LICENSE">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\.gitignore">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\wayland\.gitignore">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\gtkdrv\broadway.png">
+      <Filter>lv_drivers</Filter>
+    </None>
+    <None Include="lv_drivers\lv_drivers.mk">
+      <Filter>lv_drivers</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="lvgl">
+      <UniqueIdentifier>{7dd1c1a7-6124-4380-8010-f55c112dc6e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\core">
+      <UniqueIdentifier>{07d0750a-8a33-4403-b22b-dae156372af3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw">
+      <UniqueIdentifier>{9792605e-12b3-4140-ac4c-ea77fe5159dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\env_support">
+      <UniqueIdentifier>{529195ea-658b-4e8e-a226-3721254c2029}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw\arm2d">
+      <UniqueIdentifier>{fe14ea05-919c-4999-8116-30881bd34e3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw\nxp">
+      <UniqueIdentifier>{ef8804f9-06aa-4ba3-8517-e3a08dbb55bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw\nxp\pxp">
+      <UniqueIdentifier>{1e6015e4-e0e0-4e22-84da-eea1ce7b5ee3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw\nxp\vglite">
+      <UniqueIdentifier>{46e6bb24-efad-4a36-a58c-85a4391d4443}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw\sdl">
+      <UniqueIdentifier>{b2554a04-aff8-4aaf-b371-a7f5d5dbc57b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw\stm32_dma2d">
+      <UniqueIdentifier>{2dec3e16-20c3-4f85-88b7-1753b51f077e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw\sw">
+      <UniqueIdentifier>{8925ace9-f941-4615-8224-21b58bcc766e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\draw\swm341_dma2d">
+      <UniqueIdentifier>{1d41f459-006b-495c-9f83-6dc02f21a971}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\font">
+      <UniqueIdentifier>{d660bc57-e100-47a5-9c85-19b5d2fb05bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\hal">
+      <UniqueIdentifier>{02f73ee1-27fc-4920-bf29-895366e15cc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\misc">
+      <UniqueIdentifier>{1b1505ee-0847-433c-9918-36a5623d40d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ArduinoCore-API">
+      <UniqueIdentifier>{2061b07b-06ab-4ddd-b25d-cdcc18e54394}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lv_drivers">
+      <UniqueIdentifier>{9acd4d59-4e89-4755-bac7-5f4c8742e090}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Excluded">
+      <UniqueIdentifier>{5a6b8c97-7a6f-454a-a9bd-43b8c30c1245}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay">
+      <UniqueIdentifier>{c538f331-0d37-45b5-ae18-75bd529d30e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Adafruit_GFX">
+      <UniqueIdentifier>{cbd92736-2d92-44d3-92b7-ca83c4262253}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\stats">
+      <UniqueIdentifier>{08893c5f-bd31-4515-9683-f7bd4e8c824e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\gui">
+      <UniqueIdentifier>{6ce1b713-bde1-4228-a6d0-25017e8c6ac0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Arduino-Patch-Library">
+      <UniqueIdentifier>{ebb27367-e83b-411a-8d32-a7aeee5f068d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\dev">
+      <UniqueIdentifier>{61c17ac7-a65d-4f22-8739-78539de11357}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\img">
+      <UniqueIdentifier>{385d4509-ff81-4424-bc59-d84f25dbf67a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\gui\monitors">
+      <UniqueIdentifier>{bf6c5f60-4fb7-44b5-82c4-9a86e2b137f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\gui\monitors\small">
+      <UniqueIdentifier>{62ef3775-e65c-4c9c-989b-08b72bc3a85c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\gui\monitors\main">
+      <UniqueIdentifier>{2e99bb22-20cc-4a35-83d3-656db471a1ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\gui\configMenus">
+      <UniqueIdentifier>{2b440ce3-10ec-4395-8c53-9a8737b48442}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\config">
+      <UniqueIdentifier>{a0919ddc-decb-43aa-9cf0-e850649044a5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\gui\monitors\layout">
+      <UniqueIdentifier>{0c7a226d-e180-41df-8ba3-1964f4d47e94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\gui\monitors\medium">
+      <UniqueIdentifier>{0c648b62-0770-45b2-928d-ff70dc34a6e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Arduino_LvGL_Glue">
+      <UniqueIdentifier>{bac83763-4c56-4999-8fe1-a1e505871ad5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra">
+      <UniqueIdentifier>{42cd1273-cc2a-436a-ae63-32366fdedc6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\libs">
+      <UniqueIdentifier>{8d7b4c91-28d5-4a96-947f-9faeb3e2bf69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\layouts">
+      <UniqueIdentifier>{e1a964f1-6168-438f-b625-bfca1a4b1169}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\layouts\flex">
+      <UniqueIdentifier>{829070a1-db15-4ead-8853-2b936c29f3db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\layouts\grid">
+      <UniqueIdentifier>{0018f7a5-509d-41da-a7a7-7c21ed20d595}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\others">
+      <UniqueIdentifier>{386f4026-f846-468e-9ed9-2cf0cae00d91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\themes">
+      <UniqueIdentifier>{227fab1e-292b-47de-9eec-2f9a5a49c4b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\themes\mono">
+      <UniqueIdentifier>{a314e764-1446-4beb-a26c-cfd72c59b42f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\themes\default">
+      <UniqueIdentifier>{a0440a2f-da94-4ea9-b38d-6c7a5e9cf261}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\themes\basic">
+      <UniqueIdentifier>{884b78e7-3d0a-40bc-8431-1478a93f7421}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\extra\widgets">
+      <UniqueIdentifier>{803ddf86-35e1-4e02-9e12-47d26fcb152a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lvgl\widgets">
+      <UniqueIdentifier>{5a53546e-faad-4ff0-8142-8c705285811f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\themes">
+      <UniqueIdentifier>{cab35850-7c58-499b-9670-8c3c537ae94c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SpecializedDisplay\img\tdisplay">
+      <UniqueIdentifier>{6b0eb982-4fcb-4665-84b3-22e59fe200fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Arduino_LvGL_Glue\font">
+      <UniqueIdentifier>{b7898796-9c89-40a8-9eb9-29c8fbaa5ad7}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
 </Project>
