@@ -7,3 +7,18 @@
 [submodule "LVGL.Simulator/freetype"]
 	path = LVGL.Simulator/freetype
 	url = https://github.com/freetype/freetype
+[submodule "LVGL.Simulator/Adafruit-GFX-Library"]
+	path = LVGL.Simulator/Adafruit-GFX-Library
+	url = https://github.com/adafruit/Adafruit-GFX-Library
+[submodule "LVGL.Simulator/ArduinoCore-API"]
+	path = LVGL.Simulator/ArduinoCore-API
+	url = https://github.com/arduino/ArduinoCore-API
+[submodule "LVGL.Simulator/Adafruit_BusIO"]
+	path = LVGL.Simulator/Adafruit_BusIO
+	url = https://github.com/adafruit/Adafruit_BusIO
+[submodule "LVGL.Simulator/Arduino_LvGL_Glue"]
+	path = LVGL.Simulator/Arduino_LvGL_Glue
+	url = https://github.com/carterd/Arduino_LvGL_Glue.git
+[submodule "LVGL.Simulator/Arduino_Encoder"]
+	path = LVGL.Simulator/Arduino_Encoder
+	url = https://github.com/carterd/Arduino_Encoder.git
